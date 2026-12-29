@@ -1,0 +1,57 @@
+# C / C++ / CMake / Ninja build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+compile_commands.json
+.cache/
+*.o
+*.obj
+*.a
+*.lo
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.d
+*.gch
+*.pch
+
+# Planner runtime outputs
+*.plan
+sas_plan
+sas_plan.*
+output.sas
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editor / OS / Temp
+*.swp
+*.swo
+*~
+.#*
+\#*#
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+core
+core.*

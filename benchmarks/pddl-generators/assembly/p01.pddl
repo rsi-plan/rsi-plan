@@ -1,0 +1,60 @@
+
+
+
+(define (problem assembly-d3-m4-n5-h90-a25-r50-t10-o50)
+   (:domain assembly)
+   (:objects r0 r1 r2 r3 r4 - resource
+             a-0-0 a-1-0 a-1-1 a-1-2 a-1-3 a-2-0 a-2-1 a-2-2 a-2-3 a-2-4 a-2-5 a-2-6 a-2-7 - assembly)
+
+
+(:init
+(part-of a-1-0 a-0-0)
+(part-of a-1-1 a-0-0)
+(part-of a-1-2 a-0-0)
+(part-of a-1-3 a-0-0)
+(part-of a-2-0 a-1-0)
+(part-of a-2-1 a-1-0)
+(part-of a-2-2 a-1-1)
+(part-of a-2-3 a-1-1)
+(part-of a-2-4 a-1-2)
+(part-of a-2-5 a-1-2)
+(part-of a-2-6 a-1-3)
+(part-of a-2-7 a-1-3)
+(assemble-order a-1-0 a-1-3 a-0-0)
+(assemble-order a-2-0 a-2-1 a-1-0)
+(assemble-order a-2-1 a-2-3 a-1-1)
+(assemble-order a-2-2 a-1-2 a-0-0)
+(assemble-order a-2-4 a-2-5 a-1-2)
+(assemble-order a-2-5 a-2-0 a-1-0)
+(assemble-order a-2-6 a-1-3 a-0-0)
+(requires a-1-0 r3)
+(requires a-1-2 r0)
+(requires a-1-3 r3)
+(requires a-2-2 r2)
+(requires a-2-4 r4)
+(requires a-2-6 r0)
+(available a-2-0)
+(available a-2-1)
+(available a-2-2)
+(available a-2-3)
+(available a-2-4)
+(available a-2-5)
+(available a-2-6)
+(available a-2-7)
+(available r0)
+(available r1)
+(available r2)
+(available r3)
+(available r4)
+(transient-part a-2-1 a-1-1)
+(transient-part a-2-2 a-0-0)
+(transient-part a-2-5 a-1-0)
+(transient-part a-2-6 a-0-0)
+(remove-order a-1-2 a-2-2 a-0-0)
+)
+
+
+(:goal (complete a-0-0))
+)
+
+
